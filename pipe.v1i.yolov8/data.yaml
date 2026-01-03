@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['pipe']
+
+roboflow:
+  workspace: phctrlz
+  project: pipe-bxrdf-7ujwz
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/phctrlz/pipe-bxrdf-7ujwz/dataset/1

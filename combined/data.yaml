@@ -1,0 +1,15 @@
+path: D:/NCKH/Farm/data/combined
+train: images/train
+val: images/val
+test: images/test
+names:
+- head
+- object
+- person
+- pipe
+- potted plant
+- water
+- hammer
+- pliers
+- screw
+- wrench

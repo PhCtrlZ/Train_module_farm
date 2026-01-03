@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['water']
+
+roboflow:
+  workspace: phctrlz
+  project: water-3zc7d-ckadb
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/phctrlz/water-3zc7d-ckadb/dataset/1

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['hammer', 'pliers', 'screw', 'wrench']
+
+roboflow:
+  workspace: phctrlz
+  project: tools-segmentation-f2nhg-fhezc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/phctrlz/tools-segmentation-f2nhg-fhezc/dataset/1
